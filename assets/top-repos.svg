@@ -1,0 +1,78 @@
+<svg width="870" height="362" viewBox="0 0 870 362" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Repositories Snapshot">
+  <defs>
+    <linearGradient id="bgTop" x1="0" y1="0" x2="870" y2="362" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 17px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .sub { font: 500 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #64748b; }
+    .repo-name { font: 700 14px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdf8; }
+    .repo-desc { font: 400 11.5px 'Segoe UI', Ubuntu, Sans-Serif; fill: #cbd5e1; }
+    .repo-meta { font: 600 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8; }
+  </style>
+  <rect x="0.5" y="0.5" width="869" height="361" rx="10" fill="url(#bgTop)" stroke="#1e293b" />
+  <text x="20" y="34" class="title">Top &amp; Best Repositories Snapshot</text>
+  <text x="850" y="34" text-anchor="end" class="sub">Ranked by Stars, Commits &amp; Live Deployments · Dec 02, 2026</text>
+  <g transform="translate(20, 58)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">e-commerce</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#064e3b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #34d399;">LIVE</text>
+    <text x="16" y="46" class="repo-desc">An e-commerce website is an online platform where peopl...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#f1e05a" />
+    <text x="33" y="69" class="repo-meta">JavaScript</text>
+    <text x="140" y="69" class="repo-meta">★ 0   ⑂ 0   ● 242 commits</text>
+  </g>
+  <g transform="translate(445, 58)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">deep_research_ai</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#064e3b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #34d399;">LIVE</text>
+    <text x="16" y="46" class="repo-desc">Autonomous Deep Research AI Agent that plans, searches,...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#3572A5" />
+    <text x="33" y="69" class="repo-meta">Python</text>
+    <text x="140" y="69" class="repo-meta">★ 0   ⑂ 0   ● 96 commits</text>
+  </g>
+  <g transform="translate(20, 156)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">resume_analyzer</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#1e293b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8;">REPO</text>
+    <text x="16" y="46" class="repo-desc">AI-Powered Resume Analyzer is a web application that us...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#f1e05a" />
+    <text x="33" y="69" class="repo-meta">JavaScript</text>
+    <text x="140" y="69" class="repo-meta">★ 0   ⑂ 1   ● 134 commits</text>
+  </g>
+  <g transform="translate(445, 156)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">ACEout_Web</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#1e293b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8;">REPO</text>
+    <text x="16" y="46" class="repo-desc">Virtual Lab System: Mobile app, Web Admin &amp; AI voice as...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#f1e05a" />
+    <text x="33" y="69" class="repo-meta">JavaScript</text>
+    <text x="140" y="69" class="repo-meta">★ 1   ⑂ 0   ● 6 commits</text>
+  </g>
+  <g transform="translate(20, 254)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">student-counselling</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#064e3b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #34d399;">LIVE</text>
+    <text x="16" y="46" class="repo-desc">A scalable MERN app enabling counselling via chat, vide...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#f1e05a" />
+    <text x="33" y="69" class="repo-meta">JavaScript</text>
+    <text x="140" y="69" class="repo-meta">★ 0   ⑂ 0   ● 46 commits</text>
+  </g>
+  <g transform="translate(445, 254)">
+    <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
+    <text x="16" y="25" class="repo-name">ORBITGUARD-</text>
+    <rect x="342" y="11" width="48" height="19" rx="9.5" fill="#064e3b" />
+    <text x="366" y="24" text-anchor="middle" style="font: 700 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #34d399;">LIVE</text>
+    <text x="16" y="46" class="repo-desc">Autonomous Space Situational Awareness &amp; Collision Avoi...</text>
+    <circle cx="22" cy="65" r="4.5" fill="#3572A5" />
+    <text x="33" y="69" class="repo-meta">Python</text>
+    <text x="140" y="69" class="repo-meta">★ 0   ⑂ 0   ● 29 commits</text>
+  </g>
+</svg>

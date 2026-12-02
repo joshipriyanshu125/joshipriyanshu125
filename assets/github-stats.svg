@@ -1,0 +1,50 @@
+<svg width="495" height="215" viewBox="0 0 495 215" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Priyanshu Joshi&#x27;s GitHub Stats">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="495" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1a1b27" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a78bfa" />
+    </linearGradient>
+  </defs>
+  <style>
+    .title { font: 700 17px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .sub { font: 500 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #64748b; }
+    .label { font: 600 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #cbd5e1; }
+    .value { font: 700 13px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdf8; }
+    .grade { font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f8fafc; }
+    .rank-lbl { font: 600 10px 'Segoe UI', Ubuntu, Sans-Serif; fill: #94a3b8; letter-spacing: 0.5px; }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgGrad)" stroke="#1e293b" />
+  <text x="25" y="34" class="title">Priyanshu Joshi&#x27;s GitHub Stats</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Updated Dec 02, 2026</text>
+  <line x1="25" y1="46" x2="470" y2="46" stroke="#1e293b" stroke-width="1" />
+  <circle cx="30" cy="64" r="3.5" fill="#facc15" />
+  <text x="44" y="68" class="label">Total Stars Earned:</text>
+  <text x="295" y="68" text-anchor="end" class="value">1</text>
+  <circle cx="30" cy="86" r="3.5" fill="#38bdf8" />
+  <text x="44" y="90" class="label">Total Commits:</text>
+  <text x="295" y="90" text-anchor="end" class="value">712</text>
+  <circle cx="30" cy="108" r="3.5" fill="#a78bfa" />
+  <text x="44" y="112" class="label">Contributions (1Y):</text>
+  <text x="295" y="112" text-anchor="end" class="value">774</text>
+  <circle cx="30" cy="130" r="3.5" fill="#34d399" />
+  <text x="44" y="134" class="label">Public Repositories:</text>
+  <text x="295" y="134" text-anchor="end" class="value">11</text>
+  <circle cx="30" cy="152" r="3.5" fill="#fb923c" />
+  <text x="44" y="156" class="label">Active Days (1Y):</text>
+  <text x="295" y="156" text-anchor="end" class="value">224 days</text>
+  <circle cx="30" cy="174" r="3.5" fill="#f472b6" />
+  <text x="44" y="178" class="label">PRs / Forks:</text>
+  <text x="295" y="178" text-anchor="end" class="value">2 PRs · 2 Forks</text>
+  <g transform="translate(405, 118)">
+    <circle cx="0" cy="0" r="36" stroke="#1e293b" stroke-width="7" fill="none" />
+    <circle cx="0" cy="0" r="36" stroke="url(#ringGrad)" stroke-width="7" fill="none"
+            stroke-linecap="round" stroke-dasharray="226.19" stroke-dashoffset="18.10"
+            transform="rotate(-90)" />
+    <text x="0" y="8" text-anchor="middle" class="grade">S</text>
+    <text x="0" y="54" text-anchor="middle" class="rank-lbl">PROFILE RANK</text>
+  </g>
+</svg>
