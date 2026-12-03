@@ -16,13 +16,13 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgLang)" stroke="#1e293b" />
   <text x="25" y="34" class="title">Most Used Languages</text>
-  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 02, 2026</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 03, 2026</text>
   <g clip-path="url(#barClip)">
-    <rect x="25.00" y="62" width="283.27" height="10" fill="#f1e05a" />
-    <rect x="308.27" y="62" width="101.62" height="10" fill="#3572A5" />
-    <rect x="409.89" y="62" width="37.09" height="10" fill="#e34c26" />
-    <rect x="446.98" y="62" width="13.40" height="10" fill="#663399" />
-    <rect x="460.38" y="62" width="9.20" height="10" fill="#3178c6" />
+    <rect x="25.00" y="62" width="283.33" height="10" fill="#f1e05a" />
+    <rect x="308.33" y="62" width="101.54" height="10" fill="#3572A5" />
+    <rect x="409.87" y="62" width="37.06" height="10" fill="#e34c26" />
+    <rect x="446.93" y="62" width="13.45" height="10" fill="#663399" />
+    <rect x="460.39" y="62" width="9.19" height="10" fill="#3178c6" />
     <rect x="469.58" y="62" width="0.50" height="10" fill="#8b949e" />
   </g>
   <circle cx="31" cy="100" r="5" fill="#f1e05a" />
@@ -36,7 +36,7 @@
   <text x="45" y="152" class="meta">8.3% · 677 KB</text>
   <circle cx="261" cy="134" r="5" fill="#663399" />
   <text x="275" y="138" class="lang">CSS</text>
-  <text x="275" y="152" class="meta">3.0% · 245 KB</text>
+  <text x="275" y="152" class="meta">3.0% · 246 KB</text>
   <circle cx="31" cy="168" r="5" fill="#3178c6" />
   <text x="45" y="172" class="lang">TypeScript</text>
   <text x="45" y="186" class="meta">2.1% · 168 KB</text>
