@@ -19,7 +19,7 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgGrad)" stroke="#1e293b" />
   <text x="25" y="34" class="title">Priyanshu Joshi&#x27;s GitHub Stats</text>
-  <text x="470" y="34" text-anchor="end" class="sub">Updated Dec 06, 2026</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Updated Dec 07, 2026</text>
   <line x1="25" y1="46" x2="470" y2="46" stroke="#1e293b" stroke-width="1" />
   <circle cx="30" cy="64" r="3.5" fill="#facc15" />
   <text x="44" y="68" class="label">Total Stars Earned:</text>

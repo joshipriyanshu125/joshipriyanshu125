@@ -16,7 +16,7 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgLang)" stroke="#1e293b" />
   <text x="25" y="34" class="title">Most Used Languages</text>
-  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 06, 2026</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 07, 2026</text>
   <g clip-path="url(#barClip)">
     <rect x="25.00" y="62" width="283.33" height="10" fill="#f1e05a" />
     <rect x="308.33" y="62" width="101.54" height="10" fill="#3572A5" />
