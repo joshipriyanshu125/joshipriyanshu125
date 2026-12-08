@@ -16,30 +16,30 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgLang)" stroke="#1e293b" />
   <text x="25" y="34" class="title">Most Used Languages</text>
-  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 07, 2026</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Across All Repos · Dec 08, 2026</text>
   <g clip-path="url(#barClip)">
-    <rect x="25.00" y="62" width="283.33" height="10" fill="#f1e05a" />
-    <rect x="308.33" y="62" width="101.54" height="10" fill="#3572A5" />
-    <rect x="409.87" y="62" width="37.06" height="10" fill="#e34c26" />
-    <rect x="446.93" y="62" width="13.45" height="10" fill="#663399" />
-    <rect x="460.39" y="62" width="9.19" height="10" fill="#3178c6" />
-    <rect x="469.58" y="62" width="0.50" height="10" fill="#8b949e" />
+    <rect x="25.00" y="62" width="267.39" height="10" fill="#f1e05a" />
+    <rect x="292.39" y="62" width="94.17" height="10" fill="#3572A5" />
+    <rect x="386.56" y="62" width="40.64" height="10" fill="#e34c26" />
+    <rect x="427.19" y="62" width="29.78" height="10" fill="#3178c6" />
+    <rect x="456.97" y="62" width="12.64" height="10" fill="#663399" />
+    <rect x="469.61" y="62" width="0.50" height="10" fill="#8b949e" />
   </g>
   <circle cx="31" cy="100" r="5" fill="#f1e05a" />
   <text x="45" y="104" class="lang">JavaScript</text>
-  <text x="45" y="118" class="meta">63.7% · 5.1 MB</text>
+  <text x="45" y="118" class="meta">60.1% · 5.1 MB</text>
   <circle cx="261" cy="100" r="5" fill="#3572A5" />
   <text x="275" y="104" class="lang">Python</text>
-  <text x="275" y="118" class="meta">22.8% · 1.8 MB</text>
+  <text x="275" y="118" class="meta">21.2% · 1.8 MB</text>
   <circle cx="31" cy="134" r="5" fill="#e34c26" />
   <text x="45" y="138" class="lang">HTML</text>
-  <text x="45" y="152" class="meta">8.3% · 677 KB</text>
-  <circle cx="261" cy="134" r="5" fill="#663399" />
-  <text x="275" y="138" class="lang">CSS</text>
-  <text x="275" y="152" class="meta">3.0% · 246 KB</text>
-  <circle cx="31" cy="168" r="5" fill="#3178c6" />
-  <text x="45" y="172" class="lang">TypeScript</text>
-  <text x="45" y="186" class="meta">2.1% · 168 KB</text>
+  <text x="45" y="152" class="meta">9.1% · 801 KB</text>
+  <circle cx="261" cy="134" r="5" fill="#3178c6" />
+  <text x="275" y="138" class="lang">TypeScript</text>
+  <text x="275" y="152" class="meta">6.7% · 587 KB</text>
+  <circle cx="31" cy="168" r="5" fill="#663399" />
+  <text x="45" y="172" class="lang">CSS</text>
+  <text x="45" y="186" class="meta">2.8% · 249 KB</text>
   <circle cx="261" cy="168" r="5" fill="#8b949e" />
   <text x="275" y="172" class="lang">Other</text>
   <text x="275" y="186" class="meta">0.1% · 8 KB</text>
