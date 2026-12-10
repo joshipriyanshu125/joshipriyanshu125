@@ -14,7 +14,7 @@
   </style>
   <rect x="0.5" y="0.5" width="869" height="361" rx="10" fill="url(#bgTop)" stroke="#1e293b" />
   <text x="20" y="34" class="title">Top &amp; Best Repositories Snapshot</text>
-  <text x="850" y="34" text-anchor="end" class="sub">Ranked by Stars, Commits &amp; Live Deployments · Dec 09, 2026</text>
+  <text x="850" y="34" text-anchor="end" class="sub">Ranked by Stars, Commits &amp; Live Deployments · Dec 10, 2026</text>
   <g transform="translate(20, 58)">
     <rect x="0" y="0" width="405" height="84" rx="8" fill="#131c31" stroke="#24324d" />
     <text x="16" y="25" class="repo-name">e-commerce</text>
