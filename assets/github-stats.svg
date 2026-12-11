@@ -19,7 +19,7 @@
   </style>
   <rect x="0.5" y="0.5" width="494" height="214" rx="10" fill="url(#bgGrad)" stroke="#1e293b" />
   <text x="25" y="34" class="title">Priyanshu Joshi&#x27;s GitHub Stats</text>
-  <text x="470" y="34" text-anchor="end" class="sub">Updated Dec 10, 2026</text>
+  <text x="470" y="34" text-anchor="end" class="sub">Updated Dec 11, 2026</text>
   <line x1="25" y1="46" x2="470" y2="46" stroke="#1e293b" stroke-width="1" />
   <circle cx="30" cy="64" r="3.5" fill="#facc15" />
   <text x="44" y="68" class="label">Total Stars Earned:</text>
@@ -29,13 +29,13 @@
   <text x="295" y="90" text-anchor="end" class="value">738</text>
   <circle cx="30" cy="108" r="3.5" fill="#a78bfa" />
   <text x="44" y="112" class="label">Contributions (1Y):</text>
-  <text x="295" y="112" text-anchor="end" class="value">790</text>
+  <text x="295" y="112" text-anchor="end" class="value">791</text>
   <circle cx="30" cy="130" r="3.5" fill="#34d399" />
   <text x="44" y="134" class="label">Public Repositories:</text>
   <text x="295" y="134" text-anchor="end" class="value">12</text>
   <circle cx="30" cy="152" r="3.5" fill="#fb923c" />
   <text x="44" y="156" class="label">Active Days (1Y):</text>
-  <text x="295" y="156" text-anchor="end" class="value">231 days</text>
+  <text x="295" y="156" text-anchor="end" class="value">232 days</text>
   <circle cx="30" cy="174" r="3.5" fill="#f472b6" />
   <text x="44" y="178" class="label">PRs / Forks:</text>
   <text x="295" y="178" text-anchor="end" class="value">2 PRs · 2 Forks</text>
